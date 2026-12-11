@@ -772,6 +772,10 @@ tag : Amazon API Gateway, AWS Lambda, Amazon DynamoDB, Amazon Translate
 Step Functions と、Lambda・EventBridge・API Gateway などのサービスと連携して、簡易的なワークフローを構成する方法を学習いただけます。  
 tag : AWS Step Functions, AWS Lambda,   
 
+- <a href="https://catalog.workshops.aws/workshops/e0421293-6e3e-4068-b5c4-dc9e66c79762/ja-JP" target="_blank" onclick="sendClickCount()" onauxclick="sendClickCount()">Lambda Web Functions と Aurora DSQL で作るサーバーレス Web アプリ</a>  
+ごく普通の Node.js の Web アプリケーション (Hono) を、VPC もロードバランサーもデータベースインスタンスのサイジングも無しで AWS 上に動かすワークショップです。HTTP サーバーは AWS Lambda Web Functions で動かし、リレーショナルデータは Amazon Aurora DSQL に置きます。IAM 認証での接続、負荷試験によるスケールとアクティブ CPU 時間課金の確認、マルチリージョン化までを体験できます。  
+tag : AWS Lambda, Amazon Aurora DSQL, AWS IAM  
+
 ## ![image]([img/Arch-Category_Storage_16.png]()) Storage
 - <a href="https://pages.awscloud.com/hands-on-for-beginners-fsx-reg.html" target="_blank" onclick="sendClickCount()" onauxclick="sendClickCount()">Amazon FSx for Windows File Server を使ったファイルサーバの構築</a>  
 こちらのハンズオンでは、Amazon FSx for Windows File Server を使ってファイルサーバ構築の基礎を学ぶことが出来るようになっています。AWS 環境におけるマネージドなファイルサーバ運用に向けた一歩目として活用頂ければと思います。  

@@ -13,6 +13,11 @@ This library is licensed under the MIT-0 License. See the LICENSE file.
 
 # 更新履歴
 
+## 2026-12-11
+ハンズオンコンテンツ 1件 追加  
+Lambda Web Functions と Aurora DSQL で作るサーバーレス Web アプリ  
+https://catalog.workshops.aws/workshops/e0421293-6e3e-4068-b5c4-dc9e66c79762/ja-JP  
+
 ## 2026-07-10
 ハンズオンコンテンツ 1件 URL更新  
 Amazon VPC Lattice Workshop  
